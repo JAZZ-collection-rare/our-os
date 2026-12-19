@@ -1,0 +1,12 @@
+{
+	"name": "our-os",
+	"version": "1.0.0",
+	"description": "A Linux-based desktop operating system",
+	"main": "main.js",
+	"scripts": {
+		"start": "electron ."
+	},
+	"devDependencies": {
+		"electron": "*"
+	}
+}

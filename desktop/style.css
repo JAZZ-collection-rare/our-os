@@ -1,0 +1,18 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background: #171b25;
+	color: white;
+}
+
+#desktop {
+	padding: 40px;
+}
+
+#system-info {
+	color: #aab5c8;
+}
